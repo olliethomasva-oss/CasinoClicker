@@ -1,0 +1,2 @@
+# CasinoClicker
+minigames to survive
